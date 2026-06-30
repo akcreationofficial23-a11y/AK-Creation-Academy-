@@ -31,3 +31,4 @@ AK-Creation-Academy
 │
 └── firebase/
     └── firebase-config.js
+Home Page V2 Completed
