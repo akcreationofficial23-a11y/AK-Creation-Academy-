@@ -17,18 +17,4 @@ AK-Creation-Academy
 │   │   ├── banner1.jpg
 │   │   ├── banner2.jpg
 │   │   └── courses/
-│   └── icons/
-│
-├── pages/
-│   ├── courses.html
-│   ├── jobs.html
-│   ├── results.html
-│   ├── notes.html
-│   ├── login.html
-│   ├── register.html
-│   ├── dashboard.html
-│   └── contact.html
-│
-└── firebase/
-    └── firebase-config.js
-Home Page V2 Completed
+│   └── icons
